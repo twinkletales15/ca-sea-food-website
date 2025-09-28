@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My E-commerce Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>CA SEA FOOD</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Cart</a>
+        </nav>
+    </header>
+
+
+
+<div class="container">
+    <div class="card">
+
+    <section class="product">
+
+       
+        
+        </div>
+        <!--  Product 2 -->
+  <div class="product">
+    <img src="white-prawns.webp" alt="Prawn">
+    <h3>Prawn</h3>
+    <button onclick="addToCart('Prawn', 'https://white-prawns.webp')">
+      Add to Cart
+    </button>
+    <button onclick="buynow('octapus,')"></button>
+  </div>
+
+
+          
+          
+            <div class="product">
+                <img src="vilai meen.jpeg" alt="Vilai meen">
+                <h3>Vilai meen</h3>
+                <p>$200 PER KG</p>
+                <button onclick="addToCart('Vilai meen', 'https://vilai meen.jpeg')">
+                 Add to Cart
+                </button>
+                <button onclick="buynow('octapus,')"></button>
+
+              
+
+
+            </div>
+            <div class="product">
+                <img src="mavula fish.jpeg" alt="Mavula meen">
+                <h3>Mavula meen</h3>
+                <p>$477 PER KG</p>
+               <button onclick="addToCart('Manvula meen', 'https://vilai meen.jpeg')">
+                 Add to Cart
+                </button>
+                <button onclick="buynow('octapus,')"></button>
+                
+            </div>
+            <div class="product">
+                <img src="crab.jpg" alt="Crab">
+                <h3>Crab</h3>
+                <p>$674 PER KG</p>
+                <button onclick="addToCart('crab', 'https://crab.jpeg')">
+                 Add to Cart
+                </button>
+                <button onclick="buynow('octapus,')"></button>
+                
+            </div>
+            <div class="product">
+                <img src="octapus.jpg" alt="Octopus" width="150" onclick="addToCartAndGo('octopus',300,'octapus.jpg')">
+                <h3>Octopus</h3>
+                <p>$300 PER KG</p>
+                <button onclick="addToCart('Octapus', 'https://octapus.jpeg')">
+                 Add to Cart
+                </button>
+                <button onclick="buynow('octapus,')"></button>
+                
+
+
+           
+
+            </div>
+            <div class="product">
+                <img src="sangara.jpg" alt="sangara meen">
+                <h3>Sangara meen</h3>
+                <p>$200 PER KG</p>
+                <button onclick="addToCart('Sangara meen', 'https://sangara.jpeg')">
+                 Add to Cart
+                </button>
+                <button onclick="buynow('octapus,')"></button>
+                
+                
+                </div>
+            <div class="product">
+                <img src="vaval.jpg" alt="vaval meen">
+                <h3>Vaval meen</h3>
+                <p>$250 PER KG</p>
+                <button onclick="addToCart('vaval meen', 'https://vaval.jpeg')">
+                 Add to Cart
+                </button>
+                <button onclick="buynow('octapus,')"></button>
+
+
+
+
+                <a href="https://www.paypal.com/checkoutnow?token=YOUR_PAYPAL_TOKEN_HERE" target="_blank">
+               <button style="background:#0070ba; color:white; border:none; padding:12px 20px; border-radius:8px; cursor:pointer; font-size:16px;">
+             Buy Now with PayPal
+            </button>
+           </a>
+
+                
+            </div>
+                
+         
+            <p><a href="index.html">Back to Products</a></p>
+
+           
+
+
+  <script>
+    
+    let savedCart = JSON.parse(localStorage.getItem("cartItems")) || [];
+    let cartDiv = document.getElementById("cart");
+
+    if (savedCart.length === 0) {
+      cartDiv.innerHTML = "<p>Your cart is empty.</p>";
+    } else {
+      savedCart.forEach(item => {
+        cartDiv.innerHTML += `
+         
+        `;
+      });
+    }
+  </script>
+</body>
+</html>
+
+            <!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Cart</title>
+</head>
+<body>
+  <h2>product</h2>
+
+
+
+  <h2>Your Cart</h2>
+  <ul id="cart"></ul>
+
+  <script>
+    function addToCart(itemName) {
+      let cartList = document.getElementById("cart");
+
+      // create new list item
+      let li = document.createElement("li");
+      li.textContent = itemName;
+
+      // add it to the cart
+      cartList.appendChild(li);
+    }
+  </script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cash on Delivery</title>
+</head>
+<body>
+  <h2>Checkout</h2>
+  <p>Click below to confirm your order with <b>Cash on Delivery</b>.</p>
+
+  <button onclick="orderPlaced()">Cash on Delivery</button>
+
+  <script>
+    function orderPlaced() {
+      alert("✅ Your order has been placed with Cash on Delivery.\nPlease keep the cash ready when delivery arrives.");
+    }
+  </script>
+</body>
+</html>
+
+<link rel="stylesheet" href="style.css">
+<script src="style.js"></script>
+
+
